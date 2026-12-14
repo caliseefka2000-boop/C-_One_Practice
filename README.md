@@ -12,15 +12,9 @@ Answer:
 
 Question 3: What is the purpose of the finally block?
 Answer: 
-- The finally block guarantees execution of critical code (such as closing Scanners, streams, or releasing resources) regardless of whether an exception was thrown, caught, or neither.
+- The finally block guarantees execution of critical code (such as closing Scanners, streams, or releasing resources) regardless of whetheran exception was thrown, caught, or neither.
 
 Question 4: Why is a custom exception useful in this application?
 Answer: 
 - A custom exception (such as InvalidRegistrationException) allows the program to enforce specific business logic rules (like age requirements, mark ranges, or subject limits) and throw tailored, domain-specific error messages.
 
-
-## Restaurant Order Management System
-
-### Project Output
-
-![Restaurant Order System](restaurant-order.png)
