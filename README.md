@@ -17,3 +17,10 @@ Answer:
 Question 4: Why is a custom exception useful in this application?
 Answer: 
 - A custom exception (such as InvalidRegistrationException) allows the program to enforce specific business logic rules (like age requirements, mark ranges, or subject limits) and throw tailored, domain-specific error messages.
+
+
+## Restaurant Order Management System
+
+### Project Output
+
+![Restaurant Order System](restaurant-order.png)
